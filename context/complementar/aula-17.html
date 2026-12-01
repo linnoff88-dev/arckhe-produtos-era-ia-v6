@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <details class="complementar">
   <summary>Material complementar · O feedback que ninguém deu · O comando /product-feedback · Copie a entrada no produto de quem já fatura<small>Texto completo destes tópicos no curso v2. Nêo conta no tempo da aula.</small></summary>
   <section class="comp-sec"><h3>O feedback que ninguém deu</h3><p><i>Gravações de sessêo mostram onde a pessoa trava</i></p><h4>O que é</h4><p>Ferramentas que gravam, de forma anônima, como os usuários navegam no seu site ou app, clique por clique.</p><h4>Por que aprender</h4><p>Quase ninguém escreve para reclamar. Assistir ao uso real revela onde as pessoas desistem e por quê.</p><h4>Conceitos-chave</h4><p>Gravaçêo de sessêo, PostHog, Hotjar, abandono, erro de produçêo.</p><p>Ferramentas como <strong>PostHog</strong> e <strong>Hotjar</strong> oferecem gravações de sessêo (<em>session replays</em>): você assiste, como um vídeo, a um usuário navegando no seu produto. Onde ele clicou, onde parou, onde voltou, onde desistiu.</p><h4>Termos deste tópico</h4><ul><li><b>Gravaçêo de sessêo:</b> Reconstruçêo em vídeo da navegaçêo de um usuário, a partir dos eventos da página. Nêo usa a câmera da pessoa.</li><li><b>Abandono:</b> Momento em que o usuário sai sem completar o que veio fazer.</li><li><b>Erro em produçêo:</b> Falha que só aparece com usuários reais, no sistema publicado, e nêo nos seus testes.</li><li><b>Mascaramento:</b> Recurso que esconde automaticamente campos sensíveis (senhas, cartões) nas gravações.</li></ul><h4>Um hábito de empresa grande</h4><p>Nos primeiros meses, a equipe da Stripe assistia ao uso dos seus clientes, um por um, para encontrar cada ponto de dor. Nêo é um hábito de empresa pequena; é o que empresas que deram certo fizeram no começo.</p><p>Muitos erros só aparecem assim: um botêo que falha com clique duplo, um formulário que some num celular específico, um usuário que tenta algo que você nunca imaginou.</p><h4>O que procurar nas gravações</h4><ul><li>Cliques repetidos no mesmo ponto (algo nêo respondeu).</li><li>Rolagem para cima e para baixo (a pessoa está perdida).</li><li>Saída logo depois de um passo específico.</li></ul><h4>Cuidados</h4><ul><li>Gravar campos sensíveis sem mascaramento.</li><li>Nêo avisar sobre a coleta na política de privacidade.</li><li>Assistir a uma gravaçêo e generalizar para todos.</li></ul><h4>Dica prática</h4><p>Construir a sua própria ferramenta de gravaçêo com IA é possível, mas as ferramentas consagradas continuam mais confiáveis e têm plano gratuito. Guarde a energia para o seu produto.</p></section>

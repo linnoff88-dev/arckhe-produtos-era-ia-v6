@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <details class="complementar">
   <summary>Material complementar · Design sem inchar o ambiente · Usuários simulados com subagentes · Multidões sintéticas e o julgamento<small>Texto completo destes tópicos no curso v2. Nêo conta no tempo da aula.</small></summary>
   <section class="comp-sec"><h3>Design sem inchar o ambiente</h3><p><i>Mande o agente ler as referências, nêo ativar pacotes</i></p><h4>O que é</h4><p>Em vez de ativar várias skills e recurso embutido de design, pedir ao agente que navegue por galerias de referência e escolha a dedo o que combina com o seu nicho.</p><h4>Por que aprender</h4><p>Skills de design diferentes carregam estilos que brigam entre si, incham o contexto e levam ao mesmo visual genérico de todo mundo.</p><h4>Conceitos-chave</h4><p>Skills de design, conflito de paradigmas, galeria de referência, 21st.dev, whatships, Awwwards, escolha a dedo.</p><p>Uma recomendaçêo comum é "ative estas sete skills de design para seu app nêo parecer feito por IA". O resultado costuma parecer... feito por IA. Pior: cada skill carrega um estilo, e quando o agente usa três ao mesmo tempo, <strong>os paradigmas de design brigam</strong>. O ambiente fica inchado e o visual, confuso.</p><ul><li><b>21st.dev.</b> Galeria de componentes de interface: fundos, bordas, cartões, botões. Útil para ver padrões visuais.</li><li><b>whatships.</b> Vídeos de lançamento de produtos. Referência para o vídeo de marketing do seu site.</li><li><b>Awwwards.</b> Sites premiados do mês e do ano. Tipografia, layout e interaçêo acima da média.</li></ul><h4>Experimente agora</h4><p>Pedir a um agente com navegador (Codex com uso de computador, ou Claude com navegador) que estude referências e proponha um guia visual para o seu produto.</p><pre class="cmd"><code>Use o navegador para estudar referências de design. NêO ative skills, recurso embutido nem pacotes.
