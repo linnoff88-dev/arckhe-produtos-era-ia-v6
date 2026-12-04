@@ -22,6 +22,6 @@ Versão v2 (3 trilhas, 54 tópicos): https://linnoff88-dev.github.io/arckhe-prod
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-produtos-era-ia-v6/cursos/308-produtos-na-era-da-ia-v6-saber-o-que-vale-a-pena-construir/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-produtos-era-ia-v6/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-produtos-era-ia-v6/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-produtos-era-ia-v6/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-produtos-era-ia-v6/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-produtos-era-ia-v6/)
